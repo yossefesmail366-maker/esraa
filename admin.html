@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>Smart Appointment</h2>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">booking</a>
+      <a href="dashboard.html">dashboard</a>
+      <a href="admin.html">admin</a>
+      <a href="login.html">login</a>
+      <a href="register.html">register</a>
+    </div>
+  </nav>
+<div class="dashboard-main" style="margin-top:100px">
+
+  <h1>لوحة تحكم الأدمن</h1>
+
+  <h2>👤 المستخدمين</h2>
+  <table class="dashboard-table" id="usersTable">
+    <thead>
+      <tr>
+        <th>الاسم</th>
+        <th>Email</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <h2 style="margin-top:40px">📅 المواعيد</h2>
+  <table class="dashboard-table" id="appointmentsTable">
+    <thead>
+      <tr>
+        <th>الاسم</th>
+        <th>Email</th>
+        <th>التاريخ</th>
+        <th>الوقت</th>
+        <th>الحالة</th>
+        <th>إجراء</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
+
